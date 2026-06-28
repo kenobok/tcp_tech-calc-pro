@@ -1,0 +1,43 @@
+name: techcalc_pro
+description: "Professional field calculator — chemical, electrical & notes."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.0-158.0.dev
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  shared_preferences: ^2.5.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_native_splash: ^2.4.7
+  flutter_launcher_icons: ^0.14.4
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - images/app-icon.png
+    - images/splash-img.png
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "images/app-icon.png"
+
+flutter_native_splash:
+  color: "#ffffff"
+  image: images/splash-img.png
+  android: true
+  ios: true
+  fullscreen: true
+  android_12:
+    color: "#ffffff"
+    image: images/splash-img.png
+    fullscreen: true
